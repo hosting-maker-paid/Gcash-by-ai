@@ -1,0 +1,6 @@
+{
+  "name": "GCash Mobile Wallet",
+  "description": "Interactive mobile wallet web application with GSave, GCash Card, QR Ph, GInsure, Inbox, Transaction History, and Wallet Balance Editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

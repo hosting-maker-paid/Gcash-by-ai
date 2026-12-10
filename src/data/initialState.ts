@@ -1,0 +1,168 @@
+import { MerchantQR, WalletAppState } from '../types';
+
+export const STORAGE_KEY = 'gcash_wallet_simulator_v1';
+
+export const QR_MERCHANTS: MerchantQR[] = [
+  {
+    id: 'm-starbucks',
+    name: 'Starbucks Philippines',
+    category: 'Coffee & Bakery',
+    amount: 215,
+  },
+  {
+    id: 'm-7eleven',
+    name: '7-Eleven Convenience',
+    category: 'Retail Store',
+    amount: 148,
+  },
+  {
+    id: 'm-jollibee',
+    name: 'Jollibee Express',
+    category: 'Fast Food',
+    amount: 329,
+  },
+  {
+    id: 'm-mercury',
+    name: 'Mercury Drugstore',
+    category: 'Pharmacy',
+    amount: 460,
+  },
+];
+
+export const INITIAL_STATE: WalletAppState = {
+  fullName: 'Juan Dela Cruz',
+  mobileNumber: '0917 842 9301',
+  availableBalance: 7704.97,
+  hideBalances: false,
+  saveUp1: {
+    id: 'save-bpi',
+    badge: 'BETA',
+    name: '#MySaveUp by BPI',
+    balance: 7470,
+    interestRate: 'Up to 4.0% p.a.',
+  },
+  saveUp2: {
+    id: 'save-cimb',
+    name: 'GSave by CIMB',
+    balance: 4980,
+    interestRate: 'Up to 4.5% p.a.',
+  },
+  gLoanCreditLimit: 150000,
+  totalInvested: 8200,
+  monthlyLimitUsed: 100000,
+  monthlyLimitMax: 500000,
+  cardStatus: 'Active',
+  virtualCardNumber: '4532  8910  3341  9042',
+  contacts: [
+    {
+      id: 'c-1',
+      name: 'Roger',
+      phone: '+63 917 554 1289',
+    },
+    {
+      id: 'c-2',
+      name: 'CA••O M•• R.',
+      phone: '+63 939 802 5138',
+    },
+    {
+      id: 'c-3',
+      name: 'AN••A G•• D.',
+      phone: '+63 922 268 3067',
+    },
+  ],
+  transactions: [
+    {
+      id: 'tx-1',
+      group: 'Today',
+      time: '2:14 PM',
+      title: 'Cash In via BPI Online',
+      amount: 5000,
+      referenceNo: '8014 293 482910',
+      category: 'Cash In',
+      recipientOrSource: 'BPI Online Banking',
+    },
+    {
+      id: 'tx-2',
+      group: 'Yesterday',
+      time: '6:42 PM',
+      title: 'Send Money',
+      amount: -650,
+      referenceNo: '7012 884 190342',
+      category: 'Express Send',
+      recipientOrSource: 'Roger (+63 917 554 1289)',
+    },
+    {
+      id: 'tx-3',
+      group: 'Earlier',
+      time: '11:05 AM',
+      title: 'Meralco Electricity Bill',
+      amount: -2160.5,
+      referenceNo: '6098 441 723819',
+      category: 'Pay Bills',
+      recipientOrSource: 'Meralco (Acct ••••4821)',
+    },
+    {
+      id: 'tx-4',
+      group: 'Earlier',
+      time: '9:18 AM',
+      title: 'Buy Load',
+      amount: -90,
+      referenceNo: '5021 773 910445',
+      category: 'Buy Load',
+      recipientOrSource: 'Globe Go90 · 0917 842 9301',
+    },
+  ],
+  inbox: [
+    {
+      id: 'inb-1',
+      type: 'cashin',
+      title: 'Cash In Successful',
+      timestamp: 'Today, 2:14 PM',
+      body: 'You received ₱ 5,000.00 via BPI Online. Your new balance is ₱ 7,704.97. Ref No: 8014 293 482910.',
+      ref: '8014 293 482910',
+      unread: true,
+    },
+    {
+      id: 'inb-2',
+      type: 'promo',
+      title: 'BingoPlus Night 2024 Exclusives',
+      timestamp: 'Yesterday',
+      body: 'Enjoy instant cashback vouchers when you pay via GLife and A+ Rewards this weekend.',
+      unread: true,
+    },
+    {
+      id: 'inb-3',
+      type: 'interest',
+      title: 'GSave Monthly Interest Credited',
+      timestamp: 'May 11',
+      body: 'Keep growing your savings at up to 4.5% p.a. with zero minimum balance required.',
+      unread: false,
+    },
+  ],
+  policies: [
+    {
+      id: 'pol-1',
+      title: 'Cash for Medical Costs',
+      provider: 'Singlife Philippines',
+      coverage: 'Up to ₱ 150,000',
+      price: 150,
+      active: false,
+    },
+    {
+      id: 'pol-2',
+      title: '3-in-1 Protect Accident & Dengue',
+      provider: 'Standard Insurance',
+      coverage: 'Up to ₱ 50,000',
+      price: 0,
+      active: true,
+    },
+    {
+      id: 'pol-3',
+      title: 'Screen Protect Mobile Care',
+      provider: 'Chubb Insurance',
+      coverage: 'Up to ₱ 20,000',
+      price: 99,
+      active: false,
+    },
+  ],
+};
